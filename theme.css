@@ -1,0 +1,32 @@
+:root {
+  --ion-color-primary: #1769aa;
+  --ion-color-primary-rgb: 23, 105, 170;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-shade: #145d96;
+  --ion-color-primary-tint: #2e79b3;
+  font-family: Inter, Arial, sans-serif;
+}
+body { background: #f4f8fc; }
+.hero {
+  padding: 26px 22px 22px;
+  border-radius: 24px;
+  color: white;
+  text-align: center;
+  background: linear-gradient(145deg, #1769aa, #69b5e8);
+  box-shadow: 0 12px 28px rgba(23, 105, 170, .18);
+}
+.sun { font-size: 42px; }
+.eyebrow { margin: 8px 0 4px; font-size: 11px; letter-spacing: 2px; opacity: .9; }
+.hero h1 { margin: 5px 0; font-size: 30px; font-weight: 750; }
+.description, .muted { margin: 5px 0; font-size: 13px; opacity: .9; }
+.current-temp { margin: 14px 0 0; font-size: 54px; font-weight: 750; }
+.current-temp span { font-size: 25px; vertical-align: top; margin-left: 3px; }
+.section-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 25px 4px 12px; }
+.section-heading h2 { margin: 0; font-size: 19px; color: #17324d; }
+.section-heading p { margin: 5px 0 0; font-size: 12px; color: #708398; }
+ion-list { border-radius: 16px; overflow: hidden; }
+ion-item { --padding-start: 14px; --inner-padding-end: 14px; }
+ion-item h3 { font-weight: 650; color: #203b56; }
+ion-item p { font-size: 11px; color: #8091a2; }
+.empty { padding: 28px 10px; text-align: center; color: #718397; }
+.source { margin: 22px 0 10px; text-align: center; font-size: 11px; color: #8493a3; }
